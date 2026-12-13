@@ -126,7 +126,7 @@
     whatsapp: 'https://wa.me/584241487870?text=Hola%20Jes%C3%BAs%2C%20me%20gustar%C3%ADa%20consultar%20sobre%20tus%20servicios%20de%20consultor%C3%ADa',
     telegram: '@jesusbz21',
     telegramUrl: 'https://t.me/jesusbz21',
-    linkedin: 'https://www.linkedin.com/in/jes%C3%BAs-zerpa-807646129/',
+    linkedin: 'https://www.linkedin.com/in/jesusbzerpa/',
     github: 'https://github.com/JesusBZ',
     rpubs: 'https://rpubs.com/JesusZ',
     portfolioSite: 'https://jesusbz.github.io/',
